@@ -1284,6 +1284,10 @@ The paper examines the performance of LLMs in a particular domain.![](https://im
 
     *Hui Zeng* *et al.* arXiv 2023. [[Paper](https://arxiv.org/ftp/arxiv/papers/2308/2308.04823.pdf)] [[Source](http://cgeval.besteasy.com/)] [[GitHub](https://github.com/Felixgithub2017/CG-Eval)] 
 
+9. PACE: **"PACE: More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs"**. ![](https://img.shields.io/badge/Evaluation-green)
+
+    *Seyed Mahmoud Sajjadi Mohammadabadi.* arXiv 2026. [[Paper](https://arxiv.org/abs/2611.17610)] [[GitHub](https://github.com/mahmoudsajjadi/pace)] [[Studio](https://huggingface.co/spaces/sajjadi/pace-studio)]
+
 #### Benchmark for Holistic Evaluation
 
 1. Big-bench: **"Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models"**. ![](https://img.shields.io/badge/Dataset-blue)
