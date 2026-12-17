@@ -1250,6 +1250,10 @@ The paper examines the performance of LLMs in a particular domain.![](https://im
 
     *Yushi Bai et al.* arXiv 2023. [[Paper](https://arxiv.org/pdf/2308.14508.pdf)] [[GitHub](https://github.com/THUDM/LongBench)] 
 
+4. StoryContinuityBench: **"State Drift in Consumer LLM Interactive Fiction: A 15-Turn Empirical Benchmark Across 10 Platforms"**. ![](https://img.shields.io/badge/Dataset-blue)![](https://img.shields.io/badge/Evaluation%20Platform-yellow)
+
+    *Ouba Studio.* Zenodo 2026. [[Paper](https://doi.org/10.5281/zenodo.24549412)] [[Dataset](https://doi.org/10.7910/DVN/YEBHQR)] [[GitHub](https://github.com/ouba-studio/ai-story-apps-benchmark-2026)] [[Source](https://www.ouba.art/tools/benchmark-explorer)] 
+
 #### Benchmarks for Knowledge and Reasoning
 
 1. MMLU: **"Measuring Massive Multitask Language Understanding"**. ![](https://img.shields.io/badge/Dataset-blue)
@@ -1351,6 +1355,7 @@ The paper examines the performance of LLMs in a particular domain.![](https://im
 |             OpenKG LLM              | [[Source](https://huggingface.co/spaces/openkg/llm_leaderboard)] | Evaluation Organization/ Benchmarks for Knowledge and Reasoning |
 |             SEED-Bench              | [[Source](https://huggingface.co/spaces/AILab-CVC/SEED-Bench_Leaderboard)] | Evaluation Organization/ Benchmarks for NLU and NLG          |
 |              SuperGLUE              | [[Source](https://super.gluebenchmark.com/)]                 | Evaluation Organization/ Benchmarks for NLU and NLG          |
+|      StoryContinuityBench (2026)    | [[Source](https://huggingface.co/spaces/oubaapp/ai-story-benchmark-explorer)] | Evaluation Organization/ Benchmarks for NLU and NLG          |
 |              Toolbench              | [[Source](https://huggingface.co/spaces/qiantong-xu/toolbench-leaderboard)] | Knowledge and Capability Evaluation/ Tool Learning           |
 |      Hallucination Leaderboard      | [[Source](https://github.com/vectara/hallucination-leaderboard)] | Alignment Evaluation/ Truthfulness                           |
 |             AlpacaEval              | [[Source](https://tatsu-lab.github.io/alpaca_eval/)]         | Alignment Evaluation/ General Alignment Evaluation           |
